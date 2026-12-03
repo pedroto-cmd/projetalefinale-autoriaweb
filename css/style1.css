@@ -9,6 +9,25 @@ body {
   font-family: "Inter", sans-serif;
 }
 
+.logo {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+.cabecalho {
+  display: grid;
+  grid-template-columns: 224px 1fr 224px;
+  align-items: center;
+  background-color: #080506;
+  padding: 0 96px;
+  position: fixed;
+  height: 63px;
+  border-bottom: 2px solid #704a91;
+  width: 100%;
+  z-index: 1000;    
+}
+
 a {
   color: #f1e8d9;
   text-decoration: none;
@@ -16,9 +35,10 @@ a {
 
 .navbar {
   display: flex;
-  justify-content: center;
-  gap: 64px;
-  font-size: 22px;
+  justify-content: flex-end;
+  align-items: end;
+  gap: 48px;
+  font-size: 20px;
 }
 
 .navbar a:hover {
@@ -36,6 +56,32 @@ a {
     border-bottom: 3px solid transparent;
 }
 
+.navbar a:last-child {
+  padding: 10px 20px;
+  background-color: #ff4d55;
+  color: #0f0b0d;
+  border-radius: 6px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.destaque {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 24px 96px;
+}
+
+.sobretitulo {
+  margin-bottom: 14px;
+  color: #e5484d;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
 .titulo {
   font-family: "Cinzel", serif;
   font-size: 80px;
@@ -50,22 +96,24 @@ a {
   color: #e0313c;
 }
 
+.paragrafo {
+  max-width: 640px;
+  margin-top: 14px;
+  color: #b9b2a5;
+  font-size: 24px;
+  line-height: 1.5;
+  margin-left: 6px;
+}
+
 p {
   margin: 0;
 }
 
-h1, h2 {
+h1, h2, h3 {
   margin: 0;
 }
 
 
-.cabecalho {
-  display: grid;
-  grid-template-columns: 224px 1fr 224px;
-  align-items: center;
-  background-color: #080506;
-  padding: 0 96px;
-}
 
 
 .rodape {
