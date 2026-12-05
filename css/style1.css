@@ -1,12 +1,55 @@
+:root {
+    --fundo: #0f0b0d;
+    --cabecalho: #080506;
+    --painel: #1b1325;
+    --painel-escuro: #110b17;
+    --borda: #30203f;
+    --linha: #2c1d3a;
+
+    --roxo: #704a91;
+    --roxo-escuro: #42146a;
+    --roxo-borda: #360f59;
+    --roxo-sombra: #290944;
+    --roxo-ativo: #6c05c7;
+
+    --vermelho: #ff4d55;
+    --vermelho-claro: #e5484d;
+    --vermelho-titulo: #e0313c;
+    --vermelho-ativo: #b3121f;
+    --vinho: #590f1b;
+    --vinho-hover: #590f0f;
+    --vinho-ativo: #7a0707;
+    --vinho-borda: #67080d;
+
+    --branco: #e8e1d5;
+    --link: #f1e8d9;
+    --claro: #f4efe6;
+    --bege: #c5b99d;
+    --dourado: #e8d4b0;
+    --acinzentado: #bdb7ad;
+
+    --preto: #000000;
+    --cortina: rgba(8, 5, 6, 0.88);
+
+    --fonte-titulo: "Cinzel", serif;
+    --fonte-nome: "Playfair Display", serif;
+    --fonte-corpo: "Inter", sans-serif;
+
+    --margem: 96px;
+    --altura-cabecalho: 63px;
+}
+
+
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    background-color: #0f0b0d;
-    color: #e8e1d5;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans',;
+    background-color: var(--fundo);
+    color: var(--branco);
+    font-family: var(--fonte-corpo);
     font-size: 16px;
 }
 
@@ -19,25 +62,25 @@ body {
 
 .caixinha {
     display: block;
-    height: 63px;
+    height: var(--altura-cabecalho);
     background-color: #c7050b;
 }
 
 .cabecalho {
-    display: grid;
-    grid-template-columns: 224px 1fr 224px;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    background-color: #080506;
-    padding: 0 96px;
+    background-color: var(--cabecalho);
+    padding: 0 var(--margem);
     position: fixed;
-    height: 63px;
-    border-bottom: 2px solid #704a91;
+    height: var(--altura-cabecalho);
+    border-bottom: 2px solid var(--roxo);
     width: 100%;
-    z-index: 1000;    
+    z-index: 1000;
 }
 
 a {
-    color: #f1e8d9;
+    color: var(--link);
     text-decoration: none;
 }
 
@@ -50,12 +93,12 @@ a {
 }
 
 .navbar a:hover {
-    color: #ce3e48;
-    text-decoration: underline;
+    color: var(--vermelho-claro);
+    border-bottom-color: var(--vermelho-claro);
 }
 
 .navbar a:active {
-    color: #f1e8d9;
+    color: var(--link);
     text-decoration: underline;
 }
 
@@ -65,7 +108,7 @@ a {
 }
 
 .navbar a:last-child {
-    padding: 9px 18px;
+    padding: 8px 16px;
     background-color: #ff4d55;
     color: #0f0b0d;
     border-radius: 6px;
@@ -79,10 +122,10 @@ a {
     grid-template-columns: 1fr 1fr;
     gap: 48px;
     align-items: center;
-    margin: 24px 96px;             
-    padding: 24px 48px;             
-    border: 2px solid #704a91;      
-    background-color: #110b17;       
+    margin: 24px var(--margem) 10px var(--margem);
+    padding: 24px 48px;
+    border: 2px solid var(--roxo);
+    background-color: var(--painel-escuro);
     border-radius: 8px;
     padding-bottom: -10px;
     margin-bottom: 10px;  
@@ -93,7 +136,7 @@ a {
 
 .sobretitulo {
     margin-bottom: 14px;
-    color: #e5484d;
+    color: var(--vermelho-claro);
     font-size: 18px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -103,7 +146,7 @@ a {
     font-family: "Cinzel", serif;
     font-size: 80px;
     line-height: 1.05;
-    color: #c5b99d;
+     color: var(--bege);
     margin-top: 27px;
 }
 
@@ -111,14 +154,14 @@ a {
     font-family: "Cinzel", serif;
     font-size: 80px;
     line-height: 1.05;
-    color: #e0313c;
+    color: var(--vermelho-titulo);
     margin-left: 8%;
 }
 
 .paragrafo {
     max-width: 640px;
     margin-top: 14px;
-    color: #c5b99d;
+    color: var(--bege);
     font-size: 20px;
     line-height: 1.3;
     margin-left: 8%;
@@ -144,9 +187,10 @@ h1, h2, h3 {
 /* separar */
 hr {
     border: none;
-    border-top: 5px solid #2c1d3a;
-    margin: 58px 75px 48px 75px; 
+    border-top: 5px solid var(--linha);
+    margin: 58px var(--margem) 48px var(--margem);  
     padding-top: 0%;
+    
 
 }
 
@@ -154,15 +198,16 @@ hr {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 48px;
-    padding: 64px 96px 32px 96px;
+    padding: 10px var(--margem) 32px var(--margem);
     padding-top: 10px; 
 }
 
 .cartao {
     display: flex;
     flex-direction: column;
-    background-color: #1b1325;
-    border: 2px solid #30203f;
+    background-color: var(--painel);
+    border: 2px solid var(--borda);
+    
 }
 
 .imagem {
@@ -170,9 +215,12 @@ hr {
     width: 100%;
     height: 260px;
     object-fit: cover;
-    border-bottom: 4px solid #704a91;
+    border-bottom: 4px solid var(--roxo);
 }
 
+.descricao {
+    color: var(--acinzentado);
+}
 
 .corpo {
     display: flex;
@@ -189,15 +237,12 @@ hr {
     padding: 10px 18px;
     border: 2px solid #ff4d55;
     color: #ff4d55;
-    font-size: 18px;
     font-weight: 700;
 }
-
 
 .etiqueta,
 button {
     padding: 8px 12px;
-    font-size: 16px;
     font-weight: 700;
     white-space: nowrap;      
 }
@@ -213,33 +258,34 @@ button {
 
 .nome {
     margin-bottom: 12px;
-    font-family: "Playfair Display", serif;
-    font-size: 26px;
+    font-family: var(--fonte-nome);
+    font-size: 28px;
     line-height: 1.2;
+    text-transform: capitalize;
 }
 
 button{
     padding: 10px 12px;
-    background-color: #42146a;
-    color: #f4efe6;
+    background-color: var(--roxo-escuro);
+    color: var(--claro);
     font-size: 18px;
     font-weight: 700;
-    border: 2px solid #360f59;
+    border: 2px solid var(--roxo-borda);
     border-radius: 6px;
-    box-shadow: 0px 3px 2px #290944;
+    box-shadow: 0px 3px 2px var(--roxo-sombra);
     margin-right: 2px;    
-    font-family: "times new roman";
+    font-family: var(--fonte-corpo);
 }
 
 button:hover{
-    background-color: #360f59;
-    box-shadow: 0px 0px 0px #360f59;
+    background-color: var(--roxo-borda);
+    box-shadow: 0px 0px 0px var(--roxo-borda);
     color: rgb(229, 238, 245);
 }
 
 button:active{
-    background-color: #6c05c7;
-    box-shadow: 0px 0px 0px #360f59;
+    background-color: var(--roxo-ativo);
+    box-shadow: none;
     color: rgb(229, 238, 245);
 }
 
@@ -310,3 +356,5 @@ button:active{
   .titulo, .vermelho { font-size: 52px; }
   .navbar { gap: 24px; font-size: 16px; }
 }
+
+/* d */
