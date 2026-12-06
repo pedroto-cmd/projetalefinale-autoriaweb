@@ -1,11 +1,21 @@
-alert("Bem vindo a Aspectrum Control!");
+let primeiraVisita = true;
 
-<form class="rec_form" id="form_inscricao">
-    <input> type="email" class="campo_email" id="email_inscricao" name="email"
-           placeholder="Seu gmail" aria-label="Seu gmail" required</input>
-    <button type="submit" class="botao_inscrever" id="btn_inscrever">INSCREVA-SE</button>
-</form>
+if (primeiraVisita) {
+    setTimeout(function() {
+        alert("Bem-vindo à Aspectrum Control!");
+        primeiraVisita = false;
+    }, 1000);
+}
 
+const formulario = document.getElementById("form_inscricao");
+
+formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    alert("Inscrição realizada!");
+
+    formulario.reset();
+});
 
 
 
