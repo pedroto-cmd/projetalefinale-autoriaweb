@@ -1,26 +1,49 @@
+
+
+:root{
+    --fundo: #0f0b0d;
+    --fundo-bloco: #17171f;
+    --fundo-painel: #1c1228;
+    --borda-painel: #35264a;
+    --roxo-linha: #704a91;
+    --roxo-claro: #a889c9;
+    --lavanda: #cdb4f0;
+    --bege: #cbbd9f;
+    --bege-claro: #e6dcc8;
+    --vermelho: #dd2223;
+    --vermelho-escuro: #922d37;
+    --salmao: #df5859;
+    --verde: #7fb69a;
+
+    --fonte-titulo: 'DM Serif Display', 'Times New Roman', Times, serif;
+    --fonte-texto: 'Open Sans', Arial, Helvetica, sans-serif;
+
+    --altura-cabecalho: 64px;
+}
+
 *{
     box-sizing: border-box;
 }
 
 h1{
     margin: 0;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    font-family: var(--fonte-titulo);
     font-weight: normal;
 }
 h2{
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    font-family: var(--fonte-titulo);
     font-weight: normal;
 }
 
 body{
     margin: 0;
-    padding-top: 64px;   
+    padding-top: var(--altura-cabecalho);   /* espaço para o cabeçalho fixo */
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color: #0f0b0d;
-    color: #e6dcc8;
-    font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+    background-color: var(--fundo);
+    color: var(--bege-claro);
+    font-family: var(--fonte-texto);
     font-size: 16px;
 }
 
@@ -30,14 +53,12 @@ main{
     flex-direction: column;
 }
 
-
-
 .cabeçalho{
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    height: 64px;
+    height: var(--altura-cabecalho);
     z-index: 1000;
 
     display: grid;
@@ -45,28 +66,26 @@ main{
     align-items: center;
     padding: 0 28px;
 
-    background-color: #17171f;
-    border-bottom: 2px solid #704a91;
+    background-color: var(--fundo-bloco);
+    border-bottom: 2px solid var(--roxo-linha);
 }
 
 .marca{
     display: flex;
     align-items: center;
     gap: 12px;
-    justify-self: start;
 }
 
 .logo{
     width: 56px;
     height: 56px;
-    object-fit: contain;
 }
 
 .titulo_logo{
     margin: 0;
     font-size: 24px;
     line-height: 1.05;
-    color: #cbbd9f;
+    color: var(--bege);
 }
 
 .navbar{
@@ -77,7 +96,7 @@ main{
 
 .navbar a{
     text-decoration: none;
-    color: #e6dcc8;
+    color: var(--bege-claro);
     font-size: 20px;
 }
 
@@ -87,8 +106,6 @@ main{
     font-weight: bold;
     text-decoration: underline;
     text-decoration-color: brown;
-    text-decoration-thickness: 3px;
-    text-underline-offset: 6px;
 }
 
 .contratar{
@@ -101,13 +118,12 @@ main{
     font-size: 18px;
     font-weight: 600;
     text-decoration: none;
-
     display: flex;
     justify-content: center;
     align-items: center;
 }
 .contratar:hover{
-    background-color: #cbbd9f;
+    background-color: var(--bege);
 }
 
 
@@ -116,50 +132,50 @@ main{
     display: grid;
     grid-template-columns: 1fr minmax(520px, 49%);
     grid-template-rows: minmax(0, 1fr);
-    background-color: #17171f;
-    border-bottom: 2px solid #704a91;
+    background-color: var(--fundo-bloco);
+    border-bottom: 2px solid var(--roxo-linha);
     overflow: hidden;
 }
 
 .titulo{
     padding: 10px 20px 0 30px;
-    border-right: 1px solid #7a2e3b;   
+    border-right: 1px solid #7a2e3b;  
 }
 
 .roxo{
-    font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+    font-family: var(--fonte-texto);
     font-size: 15px;
     font-weight: 700;
-    color: #a889c9;
+    color: var(--roxo-claro);
 }
 
 .titulo h1{
     margin-top: 26px;
     font-size: clamp(44px, 4.7vw, 68px);
     line-height: 1.02;
-    color: #cbbd9f;
+    color: var(--bege);
 }
 
 .vat_simb{
+    position: relative;
+    top: 12px;            
     width: 68px;
     height: 68px;
     margin-left: 14px;
-    vertical-align: middle;
-    object-fit: contain;
-    font-size: 14px;   
+    font-size: 14px;      
 }
 
 .red{
     display: inline-block;
     margin-left: 38px;
-    color: #dd2223;
+    color: var(--vermelho);
 }
 
 .img_banner{
     justify-self: center;
     width: calc(100% - 68px);
     height: 100%;
-    object-fit: cover;
+
 }
 
 
@@ -177,35 +193,32 @@ main{
 .rec_infor{
     height: 310px;
     padding: 8px;
-    background-color: #17171f;
-    border: 2px solid #df5859;
+    background-color: var(--fundo-bloco);
+    border: 2px solid var(--salmao);
     border-radius: 4px;
 }
 
 .texto{
     margin: 0;
-    color: #cbbd9f;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    color: var(--bege);
+    font-family: var(--fonte-titulo);
     font-size: 21px;
     line-height: 1.15;
 }
-
 
 .botao{
     width: 162px;
     height: 40px;
     background: transparent;
-    color: #cbbd9f;
-    border: 3px solid #7fb69a;
+    color: var(--bege);
+    border: 3px solid var(--verde);
     border-radius: 10px;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    font-family: var(--fonte-titulo);
     font-size: 20px;
-    cursor: pointer;
 }
 .botao:hover{
     background-color: rgba(127, 182, 154, 0.18);
 }
-
 
 .quem_somos{
     display: grid;
@@ -218,27 +231,34 @@ main{
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+
 }
 
 .quem_texto{
     position: relative;
     padding: 4px 10px;
-    background-color: #1c1228;
-    border: 1px solid #35264a;
+    background-color: var(--fundo-painel);
+    border: 1px solid var(--borda-painel);
 }
 
 .inf{
     margin: 0;
     font-size: 28px;
     line-height: 1.1;
-    color: #cdb4f0;
+    color: var(--lavanda);
 }
 
 .lista{
     margin: 10px 0 0;
     padding-left: 28px;
 }
+
+.botao1{
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
 
 .destaque{
     display: flex;
@@ -249,8 +269,8 @@ main{
 .inf_dest{
     margin: 0 12px;
     padding: 1px 0;
-    background-color: #922d37;
-    color: #e6dcc8;
+    background-color: var(--vermelho-escuro);
+    color: var(--bege-claro);
     font-size: 30px;
     line-height: 1.15;
     text-align: center;
@@ -263,8 +283,8 @@ main{
     flex-direction: column;
     gap: 6px;
     padding: 6px 10px 8px;
-    background-color: #1c1228;
-    border: 1px solid #35264a;
+    background-color: var(--fundo-painel);
+    border: 1px solid var(--borda-painel);
 }
 
 .destaque_midia{
@@ -285,13 +305,11 @@ main{
     font-size: 12.5px;
     font-weight: 700;
     line-height: 1.2;
-    color: #cbbd9f;
+    color: var(--bege);
 }
 
 .botao2{
     grid-area: botao;
-    align-self: end;
-    justify-self: start;
 }
 
 .fotogr{
@@ -300,9 +318,7 @@ main{
     width: 100%;
     height: 100%;
     min-height: 0;
-    object-fit: cover;
 }
-
 
 .rec_infor{
     display: flex;
@@ -321,13 +337,12 @@ main{
 .rec_cabecalho h2{
     margin: 0;
     font-size: 28px;
-    color: #cdb4f0;
+    color: var(--lavanda);
 }
 
 .icone_envelope{
     width: 58px;
     height: 34px;
-    object-fit: contain;
 }
 
 .rec_corpo{
@@ -336,14 +351,14 @@ main{
     flex-direction: column;
     justify-content: space-between;
     padding: 8px 10px 10px;
-    background-color: #1c1228;
-    border: 1px solid #35264a;
+    background-color: var(--fundo-painel);
+    border: 1px solid var(--borda-painel);
 }
 
 .rec_corpo p{
     margin: 0;
-    color: #cbbd9f;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    color: var(--bege);
+    font-family: var(--fonte-titulo);
     font-size: 21px;
     line-height: 1.15;
 }
@@ -361,7 +376,7 @@ main{
     background-color: #ffffff;
     color: #111116;
     border: none;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    font-family: var(--fonte-titulo);
     font-size: 19px;
 }
 .campo_email::placeholder{
@@ -375,11 +390,10 @@ main{
     background-color: #a01f26;
     color: #2a0c10;
     border: none;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    font-family: var(--fonte-titulo);
     font-size: 19px;
     text-align: left;
     padding: 0 6px;
-    cursor: pointer;
 }
 .botao_inscrever:hover{
     background-color: #bd2831;
@@ -387,8 +401,8 @@ main{
 
 
 footer{
-    background-color: #17171f;
-    border-top: 2px solid #704a91;
+    background-color: var(--fundo-bloco);
+    border-top: 2px solid var(--roxo-linha);
 }
 
 .infor_baixo{
@@ -403,20 +417,18 @@ footer{
     display: flex;
     align-items: center;
     gap: 14px;
-    justify-self: start;
 }
 
 .logo_rodape{
     width: 80px;
     height: 80px;
-    object-fit: contain;
 }
 
 .marca_rodape h2{
     margin: 0;
     font-size: 28px;
     line-height: 1.05;
-    color: #cbbd9f;
+    color: var(--bege);
 }
 
 .lema{
@@ -424,9 +436,9 @@ footer{
     display: flex;
     align-items: center;
     gap: 40px;
-    font-family: 'DM Serif Display', 'Times New Roman', Times, serif;
+    font-family: var(--fonte-titulo);
     font-size: 30px;
-    color: #cbbd9f;
+    color: var(--bege);
 }
 .barra{
     font-size: 26px;
@@ -442,12 +454,10 @@ footer{
     display: block;
     width: 34px;
     height: 34px;
-    object-fit: contain;
 }
 .redes a:hover{
     opacity: 0.75;
 }
-
 
 @media (max-width: 1100px){
     .navbar{ gap: 24px; }
