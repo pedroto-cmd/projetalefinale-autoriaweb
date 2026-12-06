@@ -3,13 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="../css/pag_inicial.css">
-    <script src="js/script.js" defer></script>
+    <script src="../jv/home_js.js" defer></script>
     <title>Início | ESPECTRUM CONTROL</title>
 </head>
 <body>
@@ -76,7 +71,7 @@
 
                     <div class="destaque_midia">
                         <p class="legenda">Última foto do grupo antes da tragédia</p>
-                        <button class="botao botao2">Saiba mais</button>
+                        <button class="botao botao2"><a href="inicio.html">Saiba mais</a></button>
                         
                         <img class="fotogr" src="../archives/imgs/foto.png" alt="Última foto do grupo antes da tragédia">
                     </div>
@@ -90,15 +85,17 @@
                     <img class="icone_envelope" src="../archives/imgs/envelope.png" alt="Envelope">
                     <h2>Fique Ligado</h2>
                 </div>
-
                 <div class="rec_corpo">
                     <p>Receba os novos registros paranormais</p>
 
-                    <div class="rec_form">
-                        <input type="email" class="campo_email" placeholder="Seu gmail" aria-label="Seu gmail">
-                        <button type="button" class="botao_inscrever">INSCREVA-SE</button>
-                    </div>
+                    <form class="rec_form" id="form_inscricao">
+                        <input type="email" class="campo_email" id="email_inscricao" name="email"
+                               placeholder="Seu gmail" aria-label="Seu gmail" required>
+                        <button type="submit" class="botao_inscrever" id="btn_inscrever">INSCREVA-SE</button>
+                    </form>
                 </div>
+         
+                
             </div>
 
         </div>
