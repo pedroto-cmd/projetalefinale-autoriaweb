@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style1.css">
-    <script src="../js/script1.js" defer></script>
+    <script src="../jv/script1.js" defer></script>
 
     
     <title>Início</title>
@@ -12,10 +12,10 @@
 <body>
     <div class ="caixinha">
         <header class ="cabecalho">
-            <img class="logo" src="../imagens/logo.svg" alt="Logotipo da Spectrum">
+            <img class="logo" src="../imgcasos_solu/logo.jpg" alt="Logo da empresa Spectrun">
             <nav class ="navbar">
                 <a href="../html/inicio.html">Início</a>
-                <a href="../html/casos_solu.html">Casos Solucionados</a>
+                <a href="../html/casos_solu.html" aria-current="page">Casos Solucionados</a>
                 <a href="../html/vendas.html">Vendas</a>
                 <a href="../html/ajuda.html">Ajuda</a>
                 <a href="../html/contratar.html">Contratar</a>
@@ -28,29 +28,28 @@
         <section class="destaque">
             <div class="texto">
                 <p class="sobretitulo">ARQUIVO PARANORMAL • CASOS ENCERRADOS</p>
-                <h1 class="titulo">CASOS</h1>
-                <h1 class="vermelho">SOLUCIONADOS</h1>
+                <h1 class="titulo">CASOS
+                <span class="vermelho">SOLUCIONADOS</span></h1>
                 <p class="paragrafo">Cada presença contida e cada mistério encerrado. Conheça os casos que a nossa equipe já resolveu.</p>
             </div>
 
-            <img id="foto" src="../imagens/esqueleto.jpg" alt="Imagem por escolha artística">
-                     </section>
+            <img id="foto" src="../imgcasos_solu/Ghost.png" alt="">
+         </section>
         <hr>
 
 
         <section class="casos">
-
-            <div class="cartao">
-                <img class="imagem" src="../imagens/caso1.jpg" alt="Imagem do caso Marcas da Maldição">
+            <div class="cartao" id="cartao1">
+                <img class="imagem" src="../imgcasos_solu/caso1dnv.jpg" alt="Imagem do caso Marcas da Maldição">
                 <div class="corpo">
                 <div>
-                <h2 class="nome">Marcas da maldição</h2>
-                    <p class="descricao"> Um culto venerador de uma deusa dita como a esposa de Budha, onde  sacrificavam uns aos outros para um dito fantasma. que fantasma amaldiçoava quem o “profanava.</p>
+                <h2 class="nome">Marcas da maldição</h2>   
+                    <p class="descricao"> Um culto venerador de uma deusa dita como a esposa de Budha, onde  sacrificavam uns aos outros para um dito fantasma. O fantasma amaldiçoava quem o “profanava.</p>
                     </div>
                     <div class="rodape">
                         <p class="etiqueta">CASO Nº 01</p>
-                        <button type="button" data-link="detalhes/caso1.html">
-                            VER DETALHE 
+                        <button type="button" id="botao1" data-link="detalhes/caso1.html">
+                            VER DETALHE<span class="seta">→</span> 
                         </button>
                     </div>
                 </div>
@@ -58,17 +57,18 @@
 
             <!-- divisao  -->
 
-            <div class="cartao">
-                <img class="imagem" src="../imagens/caso2.svg" alt="Imagem do Caso de O Fantasma da Ópera">
+            <div class="cartao" id="cartao2">
+                <img class="imagem" src="../imgcasos_solu/caso2.jpg" alt="Imagem do Caso de O Fantasma da Ópera">
                 <div class="corpo">
                     <div>
                         <h2 class="nome">o fantasma da ópera</h2>
                         <p class="descricao">um possível “fantasma” assombrava uma opera, a ponto de causar desastres e catástrofes com os atores de tal teatro. Em verdade, um homem de aparência bizarra estava possuído.</p>
+
                     </div>
                         <div class="rodape">
                         <p class="etiqueta">CASO Nº 07</p>
-                        <button type="button" data-link="detalhes/caso2.html">
-                            VER DETALHE 
+                        <button type="button" id="botao2" data-link="detalhes/caso2.html">
+                            VER DETALHE<span class="seta">→</span> 
                         </button>
                     </div>
                 </div>
@@ -76,17 +76,18 @@
 
             <!-- - divisao  --> 
 
-             <div class="cartao">
-                <img class="imagem" src="../imagens/caso3.jpg" alt="Imagem do caso A Máscara da Morte Rubra">
+             <div class="cartao" id="cartao3">
+                <img class="imagem" src="../imgcasos_solu/caso3.jpg" alt="Imagem do caso A Máscara da Morte Rubra">
                 <div class="corpo">
                     <div>
-                        <h2 class="nome">:A máscara da morte rubra</h2>
+                        <h2 class="nome">A máscara da morte rubra</h2>
                         <p class="descricao"> Uma doença que fazia a pele exibir manchas vermelhas, que aos poucos faziam os próprios hospedeiros da doença ficarem em carne viva. Mal se sabia que o paranormal estava ali presente...</p>
+
                     </div>
                         <div class="rodape">
                         <p class="etiqueta">CASO Nº 049</p>
-                        <button type="button" data-link="detalhes/caso3.html">
-                            VER DETALHE 
+                        <button type="button" id="botao3" data-link="detalhes/caso3.html">
+                            VER DETALHE<span class="seta">→</span> 
                         </button>
                     </div>
                 </div>
@@ -94,17 +95,18 @@
 
             <!-- - divisao  --> 
 
-             <div class="cartao">
-                <img class="imagem" src="../imagens/caso4.jpg" alt="Imagem do Caso A Pequena Casa de Isaac e Sua Mãe">
+             <div class="cartao" id="cartao4">
+                <img class="imagem" src="../imgcasos_solu/caso4.jpg" alt="Imagem do Caso A Pequena Casa de Isaac e Sua Mãe">
                 <div class="corpo">
                     <div>
                         <h2 class="nome">A pequena casa de isaac e sua mãe</h2>
                         <p class="descricao">  A mãe de Isaac, matou seu filho em 1979, dizendo que ouviu a voz de Deus a pedir por aquilo.  a faca que ela finalizou seu filho se tornou um item amaldiçoado, prendendo a alma do pequeno Isaac e seu sangue, que nunca conseguia ser limpo e trouxe problemas severos. Fomos acionados. </p> 
+
                     </div>
                         <div class="rodape">
                         <p class="etiqueta">CASO Nº 067</p>
-                        <button type="button" data-link="detalhes/caso4.html">
-                            VER DETALHE 
+                        <button type="button" id="botao4" data-link="detalhes/caso4.html">
+                            VER DETALHE<span class="seta">→</span>
                         </button>
                     </div>
                 </div>
@@ -112,34 +114,36 @@
 
             <!-- - divisao  --> 
 
-             <div class="cartao">
-                <img class="imagem" src="../imagens/caso5.jpg" alt="Imagem do Caso CAÇADORA DE GENTE">
+             <div class="cartao" id="cartao5">
+                <img class="imagem" src="../imgcasos_solu/caso5dv.jpg" alt="Imagem do Caso CAÇADORA DE GENTE">
                 <div class="corpo">
                     <div>
                         <h2 class="nome">Caçadora de gente</h2>
                         <p class="descricao">Jorel, coloca em seu rosto uma estranha mascara amaldiçoada chamada “caçadora de gente”, possuído com ela, Jorel matou os 4 amigos. Mais tarde, ele fora colocado no hospício Overlock, e a máscara foi selada.</p> 
+
                     </div>
                         <div class="rodape">
                         <p class="etiqueta">CASO Nº 069</p>
-                        <button type="button" data-link="detalhes/caso5.html">
-                            VER DETALHE 
+                        <button type="button" id="botao5" data-link="detalhes/caso5.html">
+                            VER DETALHE<span class="seta">→</span> 
                         </button>
                     </div>
                 </div>
             </div>
             <!-- divisao  -->
 
-             <div class="cartao">
-                <img class="imagem" src="../imagens/caso6.jpg" alt="Imagem do Caso Caçadora de Gente">
+             <div class="cartao" id="cartao6">
+                <img class="imagem" src="../imgcasos_solu/caso6dv.jpg" alt="Imagem do Caso Caçadora de Gente">
                 <div class="corpo">
                     <div>
                         <h2 class="nome">A Maldição da Mansão Hill</h2>
-                        <p class="descricao">um fantasma que alimenta do medo e das fraquezas emocionais de uma família reidia na casa Hill. A filha mais nova, Nell, era constantemente assombrada por uma figura fantasmagórica, que através de ilusões, colocou uma corda em seu pescoço e a matou. Impedimos que o pior chegasse ao restante da família.</p> 
+                        <p class="descricao">um fantasma que alimenta do medo e das fraquezas emocionais de uma família na casa Hill. A filha mais nova, Nell, era constantemente assombrada por uma figura fantasmagórica, que através de ilusões, colocou uma corda em seu pescoço e a matou. Impedimos que o pior chegasse ao restante da família.</p> 
+
                     </div>
                         <div class="rodape">
                         <p class="etiqueta">CASO Nº 024</p>
-                        <button type="button" data-link="detalhes/caso6.html">
-                            VER DETALHE 
+                        <button type="button" id="botao6" data-link="detalhes/caso6.html">
+                            VER DETALHE<span class="seta">→</span>
                         </button>
                     </div>
                 </div>
@@ -153,15 +157,156 @@
             <div class="caixa">
                 <p class="chamada">Esses são só alguns dos casos que a nossa equipe já resolveu. Quer ver o arquivo completo?</p>
                 <a href="todos.html" class="todos">
-                    <h3 class="todo">VER TODOS OS CASOS →</h3>
+                    <h3 class="todo">VER TODOS OS CASOS <span class="seta">→</span></h3>
                 </a>
             </div>
         </section>
 
     </main>
     
+    <footer class="rodapeee">
+        <div class="sobre">
+            <img class="marca" src="../imagens/logo.jpg" alt="">
+            <p class="resumo">Investigação e contenção de fenômenos paranormais</p>
+        </div>
+        <p class="direitos">© 2026 Spectrum. Todos os direitos reservados.</p>
+    </footer>
 
 
+
+    <!-- Divisao -->
+<div class="fundo" id="janela1">
+    <div class="janela">
+        <img class="imagem" src="../imgcasos_solu/caso1dv.jpg" alt="Ilustração do caso Marcas de Maldição">
+        <div class="corpo">
+            <div class="conteudo">
+                <p class="sobretitulo">• CASO ENCERRADO</p>
+                <h2 class="nome" id="titulo1">Marcas de Maldição</h2>
+
+                <div class="descricao">
+                    <p class="overflow">Um culto venerador de uma deusa dita como a esposa de Budha, onde sacrificavam uns aos outros para um dito fantasma. O fantasma amaldiçoava quem o “profanava”. Ao investigarmos à fundo, um porão continha um objeto amaldiçoado que seria a fonte do poder do fantasma, e concedia a possibilidade da lavagem cerebral e o culto. Os caçadores, cientes da ameaça, enviamos cinco caçadores de 4° grau. Estes quase sucumbiram ante o espírito malevolente, após ele tanto estar fortalecido, mas um artefato raro encontrado em outra missão por eles diminuiu as forças do fantasma, e assim eles o exorcizaram, e o fantasma sucumbiu, onde hoje talvez esteja no tártaro da sociedade das almas.</p>
+                </div>
+            </div>
+            <div class="rodape">
+                <p class="etiqueta">CASO Nº 01</p>
+                <button type="button" class="voltar">FECHAR</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- d -->
+
+    <div class="fundo" id="janela2">
+        <div class="janela">
+            <img class="imagem" src="../imagens/caso2.svg" alt="Ilustração do caso Fantasma da Ópera">
+            <div class="corpo">
+                <div class="conteudo">
+                    <p class="sobretitulo">• CASO ENCERRADO</p>
+                    <h2 class="nome" id="titulo2">Fantasma da Ópera</h2>
+                    <div class="descricao">
+                        <p>Um possível “fantasma” assombrava uma opera, a ponto de causar desastres e catástrofes com os atores de tal teatro. Em verdade, um homem de aparência bizarra estava possuído por um espírito maligno, e a quem pensasse ou desejasse qualquer tipo de mal à ele, o mal recaia sob quem desejou de variadas formas. O fantasma pensava em seu hospedeiro como o receptáculo perfeito, devido aos males desejados à ele por sua aparência. Seu hospedeiro, porém, acabou se machucando quando um guarda-roupa caiu sobre ele, de tal forma que o fantasma achou tão patético que saiu em busca de outro hospedeiro. Neste momento, o fantasma estava vulnerável, então fomos acionados e com um artefato amaldiçoado capaz de selar fantasmas, selamos ele. Atualmente está sob nossa segurança máxima.</p>
+                        <p>Quanto ao hospedeiro, continuou bizarro. Ele continuou a viver nos subterrâneos da ópera de Paris, e ficou conhecido como "fantasma da ópera", o que nos indignou bastante, pois tiramos todos os fantasmas daquele local. </p>
+                    </div>
+                </div>
+                <div class="rodape">
+                    <p class="etiqueta">CASO Nº 07</p>
+                    <button type="button" class="voltar">FECHAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- d -->
+    <div class="fundo" id="janela3">
+        <div class="janela">
+            <img class="imagem" src="../imagens/caso3.jpg" alt="Ilustração do caso A Máscara da Morte Rubra">
+            <div class="corpo">
+                <div class="conteudo">
+                    <p class="sobretitulo">• CASO ENCERRADO</p>
+                    <h2 class="nome" id="titulo3">A Máscara da Morte Rubra</h2>
+
+                    <div class="descricao">
+                        <p>Uma doença que fazia a pele exibir manchas vermelhas, que aos poucos faziam os próprios hospedeiros da doença ficarem em carne viva. Mal se sabia que o paranormal estava ali presente...</p>
+                        <p>Após uma série de casos e investigações, descobrimos que o fantasma se alimentava do corpo das vítimas, e os deixava em carne viva. A única maneira de derrotá-lo seria deixando ele apossar-se de alguém, e este mesmo alguém deveria expurgá-lo enquanto o espírito consumisse seu corpo. Nossa equipe enviou uma caçadora, que finalmente conseguiu expurgá-lo, mas até hoje ela carrega queimaduras e marcas que teve enquanto resistia ao fantasma.</p>
+                    </div>
+                </div>
+                <div class="rodape">
+                    <p class="etiqueta">CASO Nº 049</p>
+                    <button type="button" class="voltar">FECHAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ <!-- d -->
+
+    <div class="fundo" id="janela4">
+        <div class="janela">
+            <img class="imagem" src="../imagens/caso4.jpg" alt="Ilustração do caso A Pequena Casa de Isaac e Sua Mãe">
+            <div class="corpo">
+                <div class="conteudo">
+                    <p class="sobretitulo">• CASO ENCERRADO</p>
+                    <h2 class="nome" id="titulo4">A Pequena Casa de Isaac e Sua Mãe</h2>
+
+                    <div class="descricao">
+                        <p>A mãe de Isaac, matou seu filho em 1979, dizendo que ouviu a voz de Deus a pedir por aquilo. a faca que ela finalizou seu filho se tornou um item amaldiçoado, prendendo a alma do pequeno Isaac e seu sangue, que nunca conseguia ser limpo e trouxe problemas severos. Fomos acionados.</p>
+                        <p>Após sermos acionaddos, com muito esforço, conseguimos selar a faca, o que deixou de trazer probelmas, mas infelizmente ainda não encontramos forma alguma de libertar a alma do pequeno isaac da faca. Quanto à mãe, não sabemos seu paradeiro. </p>
+                    </div>
+                </div>
+                <div class="rodape">
+                    <p class="etiqueta">CASO Nº 067</p>
+                    <button type="button" class="voltar">FECHAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- d -->
+
+    <div class="fundo" id="janela5">
+        <div class="janela">
+            <img class="imagem" src="../imagens/caso5.jpg" alt="Ilustração do caso Caçadora de Gente">
+            <div class="corpo">
+                <div class="conteudo">
+                    <p class="sobretitulo">• CASO ENCERRADO</p>
+                    <h2 class="nome" id="titulo5">Caçadora de Gente</h2>
+
+                    <div class="descricao" >
+                        <p>Jorel, coloca em seu rosto uma estranha mascara amaldiçoada chamada “caçadora de gente”, possuído com ela, Jorel matou os 4 amigos. Mais tarde, ele fora colocado no hospício Overlock.</p>
+                        <p>Vimos que a máscara mudava eternamente a personalidade e a mente de quem a colocasse, mas estranhamente, era tentadora. Era um fruto de esforços de fantasmas que se alimentam do desespero humano, e criaram um artefato amaldiçoado para que pudessem fazer se alimentar do desespero sem muitos esforços. Muitos desses fantasmas foram expurgardos por nós, e a máscara foi retida em segurança máxima.</p>
+                    </div>
+                </div>
+                <div class="rodape">
+                    <p class="etiqueta">CASO Nº 069</p>
+                    <button type="button" class="voltar">FECHAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- d -->
+
+    <div class="fundo" id="janela6">
+        <div class="janela">
+            <img class="imagem" src="../imagens/caso6.jpg" alt="Ilustração do caso A Maldição da Mansão Hill">
+            <div class="corpo">
+                <div class="conteudo">
+                    <p class="sobretitulo">• CASO ENCERRADO</p>
+                    <h2 class="nome" id="titulo6">A Maldição da Mansão Hill</h2>
+
+                    <div class="descricao">
+                        <p>um fantasma que alimenta do medo e das fraquezas emocionais de uma família reidia na casa Hill. A filha mais nova, Nell, era constantemente assombrada por uma figura fantasmagórica, que através de ilusões, colocou uma corda em seu pescoço e se matou. Somente após isso, soubemos da situação. O fantasma havia instigado à ela uma ilusão de sua mãe, colocando uma medalha em seu pescoço, onde na verdade, a medalha era a corda, e a mãe, o fantasma.</p>
+                        <p>Fomos em busca de salvar o restante da família o quanto antes. As ilusões também afetavam a nós, e não sabiamos até que ponto</p>
+                    </div>
+                </div>
+                <div class="rodape">
+                    <p class="etiqueta">CASO Nº 024</p>
+                    <button type="button" class="voltar">FECHAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
