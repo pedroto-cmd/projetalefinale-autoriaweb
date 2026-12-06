@@ -1,0 +1,138 @@
+.especialista {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: 24px var(--margem) 32px;
+}
+
+.especialista .cartao {
+    align-items: center;
+    text-align: center;
+    background-color: var(--painel);
+    border: 2px solid var(--vermelho-claro);
+    padding: 12px;
+}
+
+.topo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.tag {
+    padding: 2px 10px;
+    border: 1px solid var(--acinzentado);
+    border-radius: 999px;
+    color: var(--acinzentado);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.estrelas {
+    color: #e8781a;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.especialista .imagem {
+    width: 160px;
+    height: 160px;
+    margin: 16px 0 12px;
+    border: 3px solid var(--roxo);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.especialista .nome {
+    color: var(--dourado);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.especialista .corpo {
+    width: 100%;
+    padding: 0;
+}
+
+.especialista .corpo p {
+    text-align: center;
+    font-size: 14px;
+}
+
+.especialista .rodape {
+    margin-top: 16px;
+    gap: 8px;
+}
+
+.botao {
+    padding: 8px 14px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.dinheiro {
+    color: #e8781a;
+    font-weight: 700;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.dinheiro small {
+    display: block;
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--acinzentado);
+}
+hr {
+    border: none;
+    border-top: 5px solid var(--linha);
+    margin: 58px var(--margem) 48px var(--margem);  
+    padding-top: 0%;
+    
+
+}
+.botao{
+    padding: 10px 12px;
+    background-color: var(--roxo-escuro);
+    color: var(--claro);
+    font-size: 18px;
+    font-weight: 700;
+    border: 2px solid var(--roxo-borda);
+    border-radius: 6px;
+    box-shadow: 0px 3px 2px var(--roxo-sombra);
+    margin-right: 2px;    
+    font-family: var(--fonte-corpo);
+}
+
+.botao:hover{
+    background-color: var(--roxo-borda);
+    box-shadow: 0px 0px 0px var(--roxo-borda);
+    color: rgb(229, 238, 245);
+}
+
+.botao:active{
+    background-color: var(--roxo-ativo);
+    box-shadow: none;
+    color: rgb(229, 238, 245);
+}
+@media (max-width: 1500px) {
+  .cabecalho, .destaque, .especialista, .mais {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+@media (max-width: 1000px) {
+  :root { --margem: 24px; }
+  .destaque { grid-template-columns: 1fr; padding: 24px; }
+  .titulo, .vermelho { font-size: 44px; }
+  .navbar { gap: 16px; font-size: 14px; }
+  .cabecalho { padding: 0 var(--margem); }
+}
+
+@media (max-width: 600px) {
+  .navbar a:not(:last-child) { display: none; }
+  .especialista { padding-left: 16px; padding-right: 16px; }
+}
