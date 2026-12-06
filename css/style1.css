@@ -79,6 +79,10 @@ body {
     border-bottom: 2px solid var(--roxo);
 }
 
+main {
+    padding-top: var(--altura-cabecalho);
+}
+
 /* MARCA */
 
 .marca-cabecalho {
@@ -399,12 +403,17 @@ button:active{
 
 /* divisao */
 @media (max-width: 1500px) {
-  .cabeçalho, .cabecalho, .destaque, .casos, .mais {
-    padding-left: 48px;
-    padding-right: 48px;
-  }
-  .casos { grid-template-columns: 1fr 1fr; gap: 32px; }
-  .titulo, .vermelho { font-size: 64px; }
+    .destaque, .casos, .mais {
+        padding-left: 48px;
+        padding-right: 48px;
+    }
+    .casos {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+    .titulo, .vermelho {
+        font-size: 64px;
+    }
 }
 
 @media (max-width: 1000px) {
