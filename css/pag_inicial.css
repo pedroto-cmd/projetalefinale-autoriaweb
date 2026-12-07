@@ -67,7 +67,7 @@ main{
     align-items: center;
     padding: 0 28px;
 
-    background-color: var(--fundo-bloco);
+    background-color: var(--fundo);
     border-bottom: 2px solid var(--roxo-linha);
 }
 
@@ -488,6 +488,7 @@ footer{
     align-items: center;
     justify-content: space-between;
     padding: 0.1px 20px;
+    background-color: var(--fundo);
 }
 
 .direitos {
