@@ -9,14 +9,16 @@ if (primeiraVisita) {
 
 const formulario = document.getElementById("form_inscricao");
 
-localStorage.setItem("form_inscricao", formulario);
-
 formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
+    const inpemail = document.getElementById("email_inscricao")
+    const emailsalvo = inpemail.value.trim()
+
     alert("Inscrição realizada!");
 
-    formulario.reset();
-
     window.open("../html/cadastro.html");
+
+    sessionStorage.setItem("email_inscricao", emailsalvo);
+
 });
