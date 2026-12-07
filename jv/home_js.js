@@ -16,5 +16,5 @@ formulario.addEventListener("submit", function(event) {
 
     formulario.reset();
 
-    window.location.href = "cadastro.html";
+    window.open("../html/cadastro.html" , "_blank");
 });

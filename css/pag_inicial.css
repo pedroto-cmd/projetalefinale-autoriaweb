@@ -445,6 +445,7 @@ footer{
 .redes{
     display: flex;
     justify-content: flex-end;
+    align-items: center;
     justify-content: evenly;
     gap: 16px;
 }
@@ -455,7 +456,6 @@ footer{
 }
 
 #instagram {
-    position: relative;
     bottom: 10px;
     left: 6px;
     width: 60px;
