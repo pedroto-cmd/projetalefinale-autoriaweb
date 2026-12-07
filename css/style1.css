@@ -58,14 +58,22 @@ body {
 
 .logo {
     display: block;
-    height: 44px;
+    height: 56px;
     width: auto;
 }
 
+.cabecalho h2 {
+    margin-right: auto;
+    font-size: 20px;
+    align-self: center;
+    justify-self: start;
+}
+
 .caixinha {
-    display: block;
+    display: flex;
     height: var(--altura-cabecalho);
     background-color: #c7050b;
+
 }
 
 .cabecalho {
@@ -534,3 +542,7 @@ h3{
     box-shadow: 0px 0px 18px var(--vermelho-titulo);
 }
 
+.resumo {
+    position: relative;
+    bottom: 26px;
+}

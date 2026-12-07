@@ -1,0 +1,86 @@
+:root {
+    --fundo: #09132f;
+    --branco: #fef7f7;
+}
+
+body {
+    background-color: var(--fundo);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.div-01 {
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    height: 56px;
+}
+
+.titulo_logo {
+    color: var(--branco);
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    margin-left: auto; 
+    display: flex;       
+    align-items: center;
+    gap: 22px;           
+}
+
+.navbar a, .contratar {
+    margin: 20px;
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover, .contratar:hover {
+    color: #82ffc9; 
+}
+
+hr {
+    width: 98%;
+}
+
+.rodape {
+    display: flex;
+    margin-top: auto;
+}
+
+.redes {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.redes img{
+    position: relative;
+    width: 50px;
+    height: 40px;
+}
+
+#instagram {
+    position: relative;
+    bottom: 10px;
+    left: 6px;
+    width: 60px;
+    height: 60px;
+}
+
+.direitosau {
+    padding: 10px;
+    text-align: start;
+    color: var(--branco);
+}

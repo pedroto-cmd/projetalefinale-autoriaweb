@@ -1,0 +1,282 @@
+:root{
+    --fundo: #0f0b0d;
+    --fundo-bloco: #17171f;
+    --fundo-painel: #1c1228;
+    --borda-painel: #35264a;
+    --roxo-linha: #704a91;
+    --roxo-claro: #a889c9;
+    --lavanda: #cdb4f0;
+    --bege: #cbbd9f;
+    --bege-claro: #e6dcc8;
+    --vermelho: #dd2223;
+    --vermelho-escuro: #922d37;
+    --salmao: #df5859;
+    --verde: #7fb69a;
+
+    --fonte-titulo: 'DM Serif Display', 'Times New Roman', Times, serif;
+    --fonte-texto: 'Open Sans', Arial, Helvetica, sans-serif;
+
+    --altura-cabecalho: 64px;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    margin: 0;
+    font-family: var(--fonte-titulo);
+    font-weight: normal;
+}
+h2{
+    margin: 0;
+    font-family: var(--fonte-titulo);
+    font-weight: normal;
+}
+
+html,body{
+    height: 100%;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: var(--altura-cabecalho);
+    background-color: var(--fundo);
+    color: var(--bege-claro);
+    font-family: var(--fonte-texto);
+    font-size: 16px;
+}
+
+main{
+    flex: 1;
+}
+
+.cabeçalho{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--altura-cabecalho);
+    z-index: 1000;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 0 28px;
+
+    background-color: var(--fundo-bloco);
+    border-bottom: 2px solid var(--roxo-linha);
+}
+
+.marca{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo{
+    height: 56px;
+}
+
+header {
+    display: flex;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 56px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: var(--bege-claro);
+    font-size: 20px;
+}
+
+
+.navbar a:hover{
+    color: brown;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: brown;
+}
+
+.contratar{
+    justify-self: end;
+    width: 160px;
+    height: 44px;
+    border-radius: 5px;
+    background-color: #ece4d9;
+    color: #111116;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contratar:hover{
+    background-color: var(--bege);
+}
+
+.cadastro{
+    background-color: var(--vermelho-escuro);
+    margin: auto;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    min-height: 350px;
+    width: 400px;
+    border: solid 3px var(--bege-claro);
+    border-radius: 10px;
+}
+
+.cadastro h1{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.cadastro form{
+    display: flex;
+    size: 50px;
+    align-items: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--fundo-bloco);
+    color: var(--fundo);
+}
+
+label{
+    margin-top: 12px;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--bege-claro);
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"]{
+    width: 80%;
+    padding: 8px;
+    border: 1px solid var(--bege-claro);
+    border-radius: 4px;
+    background-color: var(--bege-claro);
+    color: var(--fundo);
+    margin-bottom: 12px;
+}
+
+#b1 {
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    color: var(--bege-claro);
+}
+
+footer{
+    background-color: var(--fundo-bloco);
+    border-top: 2px solid var(--roxo-linha);
+}
+
+.infor_baixo{
+    height: 104px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.marca_rodape{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo_rodape{
+    width: 80px;
+    height: 80px;
+}
+
+.marca_rodape h2{
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.05;
+    color: var(--bege);
+}
+
+.lema{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-family: var(--fonte-titulo);
+    font-size: 28px;
+    color: var(--bege);
+}
+.barra{
+    font-size: 26px;
+    color: #7c7c88;
+}
+
+.redes{
+    display: flex;
+    justify-content: flex-end;
+    justify-content: evenly;
+    gap: 16px;
+}
+.redes img{
+    display: flex;
+    width: 50px;
+    height: 40px;
+}
+
+#instagram {
+    position: relative;
+    bottom: 10px;
+    left: 6px;
+    width: 60px;
+    height: 60px;
+}
+
+.redes a:hover{
+    opacity: 0.75;
+}
+
+@media (max-width: 1100px){
+    .navbar{ gap: 24px; }
+    .navbar a{ font-size: 16px; }
+    .titulo_logo{ font-size: 18px; }
+
+    .banner{ grid-template-columns: 1fr; height: auto; }
+    .titulo{ border-right: none; padding-bottom: 20px; }
+    .img_banner{ height: 220px; margin-bottom: 12px; }
+
+    .principal{ grid-template-columns: 1fr; }
+    .qs{ min-height: 260px; }
+    .fotogr{ min-height: 170px; }
+
+    .infor_baixo{ height: auto; gap: 12px; padding: 12px 20px; grid-template-columns: 1fr; justify-items: center; }
+    .marca_rodape, .redes{ justify-self: center; }
+}
+
+.direitosau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.1px 20px;
+}
+
+.direitos {
+    position: relative;
+    left: 5px
+}
+
+#b1 {
+    background-color: #12192c;
+}
