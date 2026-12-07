@@ -9,6 +9,8 @@ if (primeiraVisita) {
 
 const formulario = document.getElementById("form_inscricao");
 
+localStorage.setItem("form_inscricao", formulario);
+
 formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
@@ -16,5 +18,5 @@ formulario.addEventListener("submit", function(event) {
 
     formulario.reset();
 
-    window.open("../html/cadastro.html" , "_blank");
+    window.open("../html/cadastro.html");
 });
